@@ -1,0 +1,11 @@
+modmap:
+  - name: Ergonomics
+    remap:
+      Space:
+        held: Super_L
+        alone: Space
+        free_hold: true
+      Enter:
+        held: Ctrl_L
+        alone: Enter
+        free_hold: true

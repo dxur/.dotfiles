@@ -1,0 +1,28 @@
+{config, pkgs, ...}:
+
+{
+  home.packages = with pkgs; [
+    i3status-rust
+  ];
+
+  programs.yambar = {
+    enable = true;
+    settings = {
+      bar = {
+        location = "top";
+        height = 26;
+        background = "00000066";
+
+        right = [
+          {
+            clock.content = [
+              {
+                string.text = "{time}";
+              }
+            ];
+          }
+        ];
+      };
+    };
+  };
+}
