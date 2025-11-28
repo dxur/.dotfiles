@@ -12,6 +12,8 @@
     xwayland-satellite
   ];
 
+  wayland.systemd.target = "niri.service";
+
   # systemd.user.services.graphical = {
   #   Unit = {
   #     Description = "Niri WM graphical session";

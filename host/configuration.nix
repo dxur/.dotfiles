@@ -36,7 +36,7 @@
   '';
 
   services.logind = {
-    lidSwitch = "suspend-then-hibernate";
+    lidSwitch = "suspend";
     powerKey = "hibernate";
     powerKeyLongPress = "poweroff";
   };
@@ -86,6 +86,7 @@
     };
   };
 
+  programs.adb.enable = true;
   programs.dconf.enable = true;
   security.polkit.enable = true;
 
@@ -110,7 +111,7 @@
   users.users.dxur = {
     isNormalUser = true;
     description = "DxUr";
-    extraGroups = [ "networkmanager" "wheel" "input" ];
+    extraGroups = [ "networkmanager" "wheel" "input" "adbusers" ];
   };
 
   programs.fish = {

@@ -28,7 +28,6 @@
     cmatrix
     peaclock
     cava
-    julia-bin
     rustup
     clang
     yazi
@@ -40,5 +39,9 @@
     google-chrome
     firefox
     nix
+  ];
+
+  home.sessionPath = [
+    ".cargo/bin"
   ];
 }
